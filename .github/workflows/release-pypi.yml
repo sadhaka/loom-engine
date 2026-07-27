@@ -34,7 +34,7 @@ jobs:
       - uses: actions/checkout@v6
       - name: Trust workspace (git safe.directory)
         run: git config --global --add safe.directory '*'
-      - uses: actions/setup-python@v6
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.x'
       - run: python -m pip install --upgrade build
